@@ -1,0 +1,16 @@
+{
+  "version": "0.1.0",
+  "supported_domains": ["cs.AI", "cs.LG", "cs.CL", "cs.CV", "stat.ML"],
+  "analysis_sections": [
+    "title",
+    "authors",
+    "abstract",
+    "core_innovation",
+    "methodology",
+    "experimental_setup",
+    "results",
+    "limitations",
+    "implementation_hints"
+  ],
+  "output_formats": ["json", "markdown", "latex"]
+}
